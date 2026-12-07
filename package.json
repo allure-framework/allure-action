@@ -41,7 +41,7 @@
     "undici": "6.29.1",
     "postcss": "8.5.28",
     "nanoid@npm:^5.1.6": "5.1.16",
-    "vite": "8.1.6",
+    "vite": "8.4.1",
     "handlebars": "4.7.10",
     "node-gyp@npm:latest": "patch:node-gyp@npm%3A13.0.2#~/.yarn/patches/node-gyp-npm-13.0.2-e24de51cbd.patch"
   },
@@ -73,7 +73,7 @@
     "rollup-plugin-license": "^3.7.1",
     "tsdown": "^0.23.0",
     "typescript": "^6.0.3",
-    "vite": "8.1.6",
+    "vite": "8.4.1",
     "vitest": "^5.0.5"
   },
   "packageManager": "yarn@4.13.0"
